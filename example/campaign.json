@@ -1,0 +1,12 @@
+{
+  "as_of": "2026-12-01",
+  "uses": [
+    {"id":"launch", "asset":"ridge", "asset_revision":"crop-v2", "start":"2026-12-05", "end":"2026-12-12", "channels":["web","print"], "territories":["AZ"]}
+  ],
+  "permissions": [
+    {"id":"studio-a", "revision":1, "recorded":"2026-11-10", "status":"active", "asset":"ridge", "asset_revision":"crop-v2", "start":"2026-12-05", "end":"2026-12-12", "channels":["web"], "territories":["AZ"], "evidence":"SYNTHETIC-STUDIO-A-1"},
+    {"id":"studio-a", "revision":2, "recorded":"2026-11-21", "status":"active", "asset":"ridge", "asset_revision":"crop-v2", "start":"2026-12-05", "end":"2026-12-08", "channels":["web"], "territories":["AZ"], "evidence":"SYNTHETIC-STUDIO-A-2"},
+    {"id":"studio-b", "revision":1, "recorded":"2026-11-28", "status":"active", "asset":"ridge", "asset_revision":"crop-v2", "start":"2026-12-10", "end":"2026-12-12", "channels":["web"], "territories":["AZ"], "evidence":"SYNTHETIC-STUDIO-B-1"},
+    {"id":"studio-print", "revision":1, "recorded":"2026-11-29", "status":"active", "asset":"ridge", "asset_revision":"crop-v2", "start":"2026-12-05", "end":"2026-12-12", "channels":["print"], "territories":["AZ"], "evidence":null}
+  ]
+}
